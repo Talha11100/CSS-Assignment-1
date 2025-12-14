@@ -1,0 +1,102 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    color: #ffffff;
+    background-color: #282828;
+    font-family: sans-serif;
+    /* text-align: center; */
+}
+
+header {
+    background-color: #212121;
+    margin: auto;
+    padding: 15px 0px 15px 15px;
+    /* text-align: right; */
+    /* width: 75%; */
+}
+
+div {
+    display: inline-block;
+    text-align: right;
+    width: 90%;
+}
+
+header nav a {
+    text-decoration: none;
+    color: black;
+    background-color: white;
+    border-radius: 4px;
+    padding: 8px;
+    /* margin: 40px; */
+}
+
+.time {
+    display: inline-block;
+    /* padding-top: 50px; */
+    padding-left: 148px;
+    font-size: 45px;
+    font-style: italic;
+    font-weight: 700;
+    color: greenyellow;
+}
+
+.anchor {
+    padding-left: 685px;
+}
+
+table,
+th,
+td {
+    border: 1px solid rgb(255, 255, 255);
+}
+
+table {
+    border-collapse: collapse;
+}
+
+tr,
+th,
+td {
+    vertical-align: middle;
+    text-align: center;
+    padding: 1px;
+}
+
+thead tr th {
+    padding: 13px;
+}
+
+.tr2 {
+    padding: 13px;
+}
+
+table {
+    width: 75%;
+    margin: auto;
+    margin-bottom: 50px;
+}
+
+h1 {
+    text-align: center;
+    width: 75%;
+    margin: 30px auto;
+    text-align-last: center;
+}
+
+.tr1 {
+    padding: 20px 40px 20px 40px;
+}
+
+.extrapadding {
+    padding: 10px;
+}
+
+footer {
+    background-color: #212121;
+    text-align: center;
+    padding: 10px;
+}
